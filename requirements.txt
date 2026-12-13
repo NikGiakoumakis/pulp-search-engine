@@ -1,2 +1,4 @@
-elasticsearch
-bibtexparser
+elasticsearch>=9,<10
+bibtexparser<2
+streamlit
+pandas
